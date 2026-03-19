@@ -1,0 +1,111 @@
+{
+  "_comment": "Configuración de automatización para Seven Deadly Sins: Grand Cross",
+  "_comment2": "Ajusta las coordenadas según tu resolución de pantalla. Usa 'adb shell screencap -p /sdcard/screen.png && adb pull /sdcard/screen.png' para capturar la pantalla y medir las posiciones.",
+
+  "device": {
+    "resolution": "1080x2340",
+    "adb_path": "adb",
+    "device_id": null,
+    "comment": "device_id: null = primer dispositivo conectado. Usa 'adb devices' para ver el ID de tu dispositivo"
+  },
+
+  "delays": {
+    "tap": 0.5,
+    "after_battle": 4.0,
+    "loading_screen": 3.0,
+    "animation": 2.0,
+    "short": 0.8,
+    "long": 5.0
+  },
+
+  "coordinates": {
+    "_comment": "Coordenadas para resolución 1080x2340. Si tu resolución es diferente, escala proporcionalmente.",
+
+    "navigation": {
+      "home_button": [540, 2200],
+      "back_button": [80, 2200],
+      "ok_button": [540, 1400],
+      "close_button": [540, 1600],
+      "confirm_button": [700, 1400],
+      "cancel_button": [380, 1400]
+    },
+
+    "main_menu": {
+      "adventure": [200, 1900],
+      "town": [540, 1900],
+      "tavern": [880, 1900],
+      "pvp": [150, 1700],
+      "guild": [400, 1700]
+    },
+
+    "daily_missions": {
+      "tab": [540, 400],
+      "first_mission": [540, 700],
+      "second_mission": [540, 900],
+      "third_mission": [540, 1100],
+      "claim_reward": [900, 700]
+    },
+
+    "mailbox": {
+      "icon": [960, 200],
+      "claim_all": [540, 1900],
+      "ok": [540, 1400]
+    },
+
+    "boss_battle": {
+      "menu": [200, 1700],
+      "death_match": [300, 800],
+      "start": [540, 1800],
+      "auto_battle": [200, 300],
+      "speed_up": [300, 300],
+      "next": [540, 1900]
+    },
+
+    "pvp": {
+      "menu": [150, 1700],
+      "quick_match": [540, 900],
+      "start": [540, 1800],
+      "next": [540, 1900]
+    },
+
+    "tavern": {
+      "icon": [880, 1900],
+      "side_story_tab": [400, 500],
+      "first_story": [540, 700],
+      "start": [540, 1800],
+      "skip": [900, 300],
+      "next": [540, 1900]
+    },
+
+    "login_bonus": {
+      "claim": [540, 1600],
+      "ok": [540, 1400]
+    },
+
+    "stamina": {
+      "comment": "Coordenadas para verificar/comprar stamina si es necesario",
+      "stamina_icon": [300, 150],
+      "buy_stamina": [700, 1200],
+      "confirm": [700, 1400]
+    }
+  },
+
+  "missions": {
+    "comment": "Configura qué misiones ejecutar y cuántas veces",
+    "login_bonus": true,
+    "claim_mail": true,
+    "boss_battle": {
+      "enabled": true,
+      "runs": 3
+    },
+    "pvp": {
+      "enabled": true,
+      "runs": 3
+    },
+    "tavern_side_story": {
+      "enabled": true,
+      "runs": 2
+    },
+    "daily_missions_claim": true
+  }
+}
